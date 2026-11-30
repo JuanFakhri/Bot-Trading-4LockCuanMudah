@@ -35,12 +35,12 @@
 "confidence": 0.699,
 "features": "{\"machine\": \"short\", \"regime\": \"BEAR\", \"fib_bucket\": \"0.55-0.618\", \"rsi_htf_bucket\": \"lo\", \"rsi_ltf_bucket\": \"na\", \"dow\": 6, \"usdtd_pos_bucket\": \"na\", \"score_bucket\": \"lo\", \"ad_rising\": null, \"sar_confirm\": false}",
 "plan": "{\"entry\": 0.01367, \"sl\": 0.0140302, \"tp1\": 0.0133098, \"tp2\": 0.0129496, \"breakeven\": 0.0136495, \"risk_per_unit\": 0.0003602, \"rr\": 2.0, \"rr_ok\": true, \"tp_source\": \"smc\", \"position_size\": 55524.682882, \"risk_pct\": 0.02, \"sl_pct\": 0.0263}",
-"status": "OPEN",
+"status": "RESOLVED",
 "tp1_hit": 0,
-"outcome": null,
-"r_multiple": null,
-"exit_price": null,
-"resolved_ts": null
+"outcome": "LOSS",
+"r_multiple": -1.0,
+"exit_price": 0.0140302,
+"resolved_ts": "2026-11-30T03:00:59.336707+00:00"
 }
 ],
 "pattern_stats": [
@@ -278,9 +278,9 @@
 {
 "signature": "S|fib=0.55-0.618|usdtd=na|sar=False",
 "wins": 114,
-"losses": 52,
-"sum_r": 73.07900000000001,
-"updated_ts": "2026-11-29T11:39:52.338193+00:00"
+"losses": 53,
+"sum_r": 72.07900000000001,
+"updated_ts": "2026-11-30T03:00:59.619848+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.55-0.618|rH=lo|rL=na|ud=na|ad=None|sar=False|dow=4",
@@ -292,9 +292,9 @@
 {
 "signature": "short|reg=BEAR|fib=0.55-0.618|rH=lo|rL=na|ud=na|ad=None|sar=False|dow=6",
 "wins": 9,
-"losses": 3,
-"sum_r": 4.6850000000000005,
-"updated_ts": "2026-11-29T11:39:52.296835+00:00"
+"losses": 4,
+"sum_r": 3.6850000000000005,
+"updated_ts": "2026-11-30T03:00:59.619848+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.5-0.55|rH=mid|rL=na|ud=na|ad=None|sar=False|dow=0",
@@ -673,12 +673,12 @@
 },
 {
 "id": 35,
-"ts": "2026-11-29T11:39:52.338193+00:00",
+"ts": "2026-11-30T03:00:59.619848+00:00",
 "signature": "S|fib=0.55-0.618|usdtd=na|sar=False",
 "kind": "FAVOR",
-"text": "✅ Diutamakan: sinyal SHORT pola [fib 0.55-0.618, USDT.D na, SAR no] menang 114/166 (69%). Diberi prioritas.",
-"win_rate": 0.687,
-"samples": 166
+"text": "✅ Diutamakan: sinyal SHORT pola [fib 0.55-0.618, USDT.D na, SAR no] menang 114/167 (68%). Diberi prioritas.",
+"win_rate": 0.683,
+"samples": 167
 },
 {
 "id": 36,
