@@ -14,12 +14,12 @@
 "confidence": 0.564,
 "features": "{\"machine\": \"short\", \"regime\": \"BEAR\", \"fib_bucket\": \"0.55-0.618\", \"rsi_htf_bucket\": \"mid\", \"rsi_ltf_bucket\": \"na\", \"dow\": 6, \"usdtd_pos_bucket\": \"na\", \"score_bucket\": \"lo\", \"ad_rising\": null, \"sar_confirm\": false}",
 "plan": "{\"entry\": 0.9317, \"sl\": 0.95168879, \"tp1\": 0.91171121, \"tp2\": 0.89172243, \"breakeven\": 0.93030245, \"risk_per_unit\": 0.01998879, \"rr\": 2.0, \"rr_ok\": true, \"tp_source\": \"smc\", \"position_size\": 1000.56103, \"risk_pct\": 0.02, \"sl_pct\": 0.0215}",
-"status": "OPEN",
+"status": "RESOLVED",
 "tp1_hit": 0,
-"outcome": null,
-"r_multiple": null,
-"exit_price": null,
-"resolved_ts": null
+"outcome": "LOSS",
+"r_multiple": -1.0,
+"exit_price": 0.95168879,
+"resolved_ts": "2026-12-01T04:00:24.825629+00:00"
 },
 {
 "id": 2,
@@ -278,9 +278,9 @@
 {
 "signature": "S|fib=0.55-0.618|usdtd=na|sar=False",
 "wins": 114,
-"losses": 53,
-"sum_r": 72.07900000000001,
-"updated_ts": "2026-11-30T03:00:59.619848+00:00"
+"losses": 54,
+"sum_r": 71.07900000000001,
+"updated_ts": "2026-12-01T04:00:25.468113+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.55-0.618|rH=lo|rL=na|ud=na|ad=None|sar=False|dow=4",
@@ -376,9 +376,9 @@
 {
 "signature": "short|reg=BEAR|fib=0.55-0.618|rH=mid|rL=na|ud=na|ad=None|sar=False|dow=6",
 "wins": 3,
-"losses": 4,
-"sum_r": -1.38,
-"updated_ts": "2026-11-29T11:39:51.172214+00:00"
+"losses": 5,
+"sum_r": -2.38,
+"updated_ts": "2026-12-01T04:00:25.468113+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.5-0.55|rH=mid|rL=na|ud=na|ad=None|sar=False|dow=2",
@@ -673,12 +673,12 @@
 },
 {
 "id": 35,
-"ts": "2026-11-30T03:00:59.619848+00:00",
+"ts": "2026-12-01T04:00:25.468113+00:00",
 "signature": "S|fib=0.55-0.618|usdtd=na|sar=False",
 "kind": "FAVOR",
-"text": "✅ Diutamakan: sinyal SHORT pola [fib 0.55-0.618, USDT.D na, SAR no] menang 114/167 (68%). Diberi prioritas.",
-"win_rate": 0.683,
-"samples": 167
+"text": "✅ Diutamakan: sinyal SHORT pola [fib 0.55-0.618, USDT.D na, SAR no] menang 114/168 (68%). Diberi prioritas.",
+"win_rate": 0.679,
+"samples": 168
 },
 {
 "id": 36,
