@@ -3,607 +3,616 @@
 "pattern_stats": [
 {
 "signature": "L|fib=breakout|ad=True|dow=0",
-"wins": 14,
-"losses": 9,
-"sum_r": 4.632,
-"updated_ts": "2026-12-06T11:32:42.379498+00:00"
+"wins": 22,
+"losses": 14,
+"sum_r": 8.909000000000002,
+"updated_ts": "2026-12-13T17:14:36.195928+00:00"
 },
 {
 "signature": "long|reg=BULL|fib=breakout|rH=na|rL=na|ud=na|ad=True|sar=None|dow=0",
-"wins": 14,
-"losses": 9,
-"sum_r": 4.632,
-"updated_ts": "2026-12-06T11:32:42.379498+00:00"
+"wins": 22,
+"losses": 14,
+"sum_r": 8.909000000000002,
+"updated_ts": "2026-12-13T17:14:36.195928+00:00"
 },
 {
 "signature": "L|fib=golden|ad=None|dow=0",
-"wins": 160,
-"losses": 82,
-"sum_r": 68.90399999999997,
-"updated_ts": "2026-12-06T11:32:42.522210+00:00"
+"wins": 142,
+"losses": 87,
+"sum_r": 46.761,
+"updated_ts": "2026-12-13T17:14:36.325870+00:00"
 },
 {
 "signature": "long|reg=BULL|fib=golden|rH=na|rL=na|ud=na|ad=None|sar=None|dow=0",
-"wins": 160,
-"losses": 82,
-"sum_r": 68.90399999999997,
-"updated_ts": "2026-12-06T11:32:42.522210+00:00"
+"wins": 142,
+"losses": 87,
+"sum_r": 46.761,
+"updated_ts": "2026-12-13T17:14:36.325870+00:00"
 },
 {
 "signature": "L|fib=golden|ad=None|dow=1",
-"wins": 109,
-"losses": 103,
-"sum_r": -7.06399999999999,
-"updated_ts": "2026-12-06T11:32:42.516720+00:00"
+"wins": 92,
+"losses": 107,
+"sum_r": -19.461999999999996,
+"updated_ts": "2026-12-13T17:14:36.321376+00:00"
 },
 {
 "signature": "long|reg=BULL|fib=golden|rH=na|rL=na|ud=na|ad=None|sar=None|dow=1",
-"wins": 109,
-"losses": 103,
-"sum_r": -7.06399999999999,
-"updated_ts": "2026-12-06T11:32:42.516720+00:00"
+"wins": 92,
+"losses": 107,
+"sum_r": -19.461999999999996,
+"updated_ts": "2026-12-13T17:14:36.321376+00:00"
 },
 {
 "signature": "L|fib=breakout|ad=True|dow=1",
-"wins": 3,
+"wins": 2,
 "losses": 10,
-"sum_r": -4.255,
-"updated_ts": "2026-12-06T11:32:42.502487+00:00"
+"sum_r": -4.170999999999999,
+"updated_ts": "2026-12-13T17:14:36.305341+00:00"
 },
 {
 "signature": "long|reg=BULL|fib=breakout|rH=na|rL=na|ud=na|ad=True|sar=None|dow=1",
-"wins": 3,
+"wins": 2,
 "losses": 10,
-"sum_r": -4.255,
-"updated_ts": "2026-12-06T11:32:42.502487+00:00"
-},
-{
-"signature": "L|fib=golden|ad=None|dow=3",
-"wins": 80,
-"losses": 95,
-"sum_r": -7.680999999999998,
-"updated_ts": "2026-12-06T11:32:42.537232+00:00"
-},
-{
-"signature": "long|reg=BULL|fib=golden|rH=na|rL=na|ud=na|ad=None|sar=None|dow=3",
-"wins": 80,
-"losses": 95,
-"sum_r": -7.680999999999998,
-"updated_ts": "2026-12-06T11:32:42.537232+00:00"
-},
-{
-"signature": "L|fib=golden|ad=None|dow=2",
-"wins": 118,
-"losses": 78,
-"sum_r": 27.76899999999999,
-"updated_ts": "2026-12-06T11:32:42.511337+00:00"
-},
-{
-"signature": "long|reg=BULL|fib=golden|rH=na|rL=na|ud=na|ad=None|sar=None|dow=2",
-"wins": 118,
-"losses": 78,
-"sum_r": 27.76899999999999,
-"updated_ts": "2026-12-06T11:32:42.511337+00:00"
-},
-{
-"signature": "L|fib=golden|ad=None|dow=4",
-"wins": 75,
-"losses": 153,
-"sum_r": -62.794000000000004,
-"updated_ts": "2026-12-06T11:32:42.604646+00:00"
-},
-{
-"signature": "long|reg=BULL|fib=golden|rH=na|rL=na|ud=na|ad=None|sar=None|dow=4",
-"wins": 75,
-"losses": 153,
-"sum_r": -62.794000000000004,
-"updated_ts": "2026-12-06T11:32:42.604646+00:00"
-},
-{
-"signature": "L|fib=breakout|ad=True|dow=4",
-"wins": 7,
-"losses": 6,
-"sum_r": -0.09600000000000009,
-"updated_ts": "2026-12-06T11:32:41.284431+00:00"
-},
-{
-"signature": "long|reg=BULL|fib=breakout|rH=na|rL=na|ud=na|ad=True|sar=None|dow=4",
-"wins": 7,
-"losses": 6,
-"sum_r": -0.09600000000000009,
-"updated_ts": "2026-12-06T11:32:41.284431+00:00"
-},
-{
-"signature": "L|fib=golden|ad=None|dow=5",
-"wins": 167,
-"losses": 65,
-"sum_r": 78.11500000000004,
-"updated_ts": "2026-12-06T11:32:42.413542+00:00"
-},
-{
-"signature": "long|reg=BULL|fib=golden|rH=na|rL=na|ud=na|ad=None|sar=None|dow=5",
-"wins": 167,
-"losses": 65,
-"sum_r": 78.11500000000004,
-"updated_ts": "2026-12-06T11:32:42.413542+00:00"
+"sum_r": -4.170999999999999,
+"updated_ts": "2026-12-13T17:14:36.305341+00:00"
 },
 {
 "signature": "L|fib=breakout|ad=True|dow=3",
 "wins": 16,
-"losses": 26,
-"sum_r": -4.273999999999998,
-"updated_ts": "2026-12-06T11:32:42.606582+00:00"
+"losses": 23,
+"sum_r": -2.4209999999999994,
+"updated_ts": "2026-12-13T17:14:36.337697+00:00"
 },
 {
 "signature": "long|reg=BULL|fib=breakout|rH=na|rL=na|ud=na|ad=True|sar=None|dow=3",
 "wins": 16,
-"losses": 26,
-"sum_r": -4.273999999999998,
-"updated_ts": "2026-12-06T11:32:42.606582+00:00"
+"losses": 23,
+"sum_r": -2.4209999999999994,
+"updated_ts": "2026-12-13T17:14:36.337697+00:00"
 },
 {
-"signature": "L|fib=golden|ad=None|dow=6",
-"wins": 153,
-"losses": 96,
-"sum_r": 56.88700000000002,
-"updated_ts": "2026-12-06T11:32:42.603390+00:00"
+"signature": "L|fib=golden|ad=None|dow=3",
+"wins": 61,
+"losses": 94,
+"sum_r": -24.307999999999993,
+"updated_ts": "2026-12-13T17:14:36.329016+00:00"
 },
 {
-"signature": "long|reg=BULL|fib=golden|rH=na|rL=na|ud=na|ad=None|sar=None|dow=6",
-"wins": 153,
-"losses": 96,
-"sum_r": 56.88700000000002,
-"updated_ts": "2026-12-06T11:32:42.603390+00:00"
+"signature": "long|reg=BULL|fib=golden|rH=na|rL=na|ud=na|ad=None|sar=None|dow=3",
+"wins": 61,
+"losses": 94,
+"sum_r": -24.307999999999993,
+"updated_ts": "2026-12-13T17:14:36.329016+00:00"
 },
 {
-"signature": "L|fib=breakout|ad=True|dow=6",
-"wins": 16,
-"losses": 5,
-"sum_r": 4.63,
-"updated_ts": "2026-12-06T11:32:42.395222+00:00"
+"signature": "L|fib=golden|ad=None|dow=4",
+"wins": 60,
+"losses": 147,
+"sum_r": -67.03200000000001,
+"updated_ts": "2026-12-13T17:14:36.335576+00:00"
 },
 {
-"signature": "long|reg=BULL|fib=breakout|rH=na|rL=na|ud=na|ad=True|sar=None|dow=6",
-"wins": 16,
-"losses": 5,
-"sum_r": 4.63,
-"updated_ts": "2026-12-06T11:32:42.395222+00:00"
+"signature": "long|reg=BULL|fib=golden|rH=na|rL=na|ud=na|ad=None|sar=None|dow=4",
+"wins": 60,
+"losses": 147,
+"sum_r": -67.03200000000001,
+"updated_ts": "2026-12-13T17:14:36.335576+00:00"
 },
 {
 "signature": "L|fib=breakout|ad=True|dow=2",
 "wins": 2,
 "losses": 4,
 "sum_r": -0.5,
-"updated_ts": "2026-12-06T11:32:40.885088+00:00"
+"updated_ts": "2026-12-13T17:14:34.745166+00:00"
 },
 {
 "signature": "long|reg=BULL|fib=breakout|rH=na|rL=na|ud=na|ad=True|sar=None|dow=2",
 "wins": 2,
 "losses": 4,
 "sum_r": -0.5,
-"updated_ts": "2026-12-06T11:32:40.885088+00:00"
+"updated_ts": "2026-12-13T17:14:34.745166+00:00"
+},
+{
+"signature": "L|fib=golden|ad=None|dow=5",
+"wins": 158,
+"losses": 62,
+"sum_r": 74.60300000000002,
+"updated_ts": "2026-12-13T17:14:36.232267+00:00"
+},
+{
+"signature": "long|reg=BULL|fib=golden|rH=na|rL=na|ud=na|ad=None|sar=None|dow=5",
+"wins": 158,
+"losses": 62,
+"sum_r": 74.60300000000002,
+"updated_ts": "2026-12-13T17:14:36.232267+00:00"
+},
+{
+"signature": "L|fib=golden|ad=None|dow=6",
+"wins": 154,
+"losses": 95,
+"sum_r": 58.40400000000002,
+"updated_ts": "2026-12-13T17:14:36.334130+00:00"
+},
+{
+"signature": "long|reg=BULL|fib=golden|rH=na|rL=na|ud=na|ad=None|sar=None|dow=6",
+"wins": 154,
+"losses": 95,
+"sum_r": 58.40400000000002,
+"updated_ts": "2026-12-13T17:14:36.334130+00:00"
+},
+{
+"signature": "L|fib=breakout|ad=True|dow=6",
+"wins": 14,
+"losses": 4,
+"sum_r": 4.397,
+"updated_ts": "2026-12-13T17:14:36.210788+00:00"
+},
+{
+"signature": "long|reg=BULL|fib=breakout|rH=na|rL=na|ud=na|ad=True|sar=None|dow=6",
+"wins": 14,
+"losses": 4,
+"sum_r": 4.397,
+"updated_ts": "2026-12-13T17:14:36.210788+00:00"
+},
+{
+"signature": "L|fib=golden|ad=None|dow=2",
+"wins": 116,
+"losses": 79,
+"sum_r": 25.636999999999993,
+"updated_ts": "2026-12-13T17:14:36.315724+00:00"
+},
+{
+"signature": "long|reg=BULL|fib=golden|rH=na|rL=na|ud=na|ad=None|sar=None|dow=2",
+"wins": 116,
+"losses": 79,
+"sum_r": 25.636999999999993,
+"updated_ts": "2026-12-13T17:14:36.315724+00:00"
+},
+{
+"signature": "L|fib=breakout|ad=True|dow=4",
+"wins": 3,
+"losses": 5,
+"sum_r": -1.927,
+"updated_ts": "2026-12-13T17:14:35.149707+00:00"
+},
+{
+"signature": "long|reg=BULL|fib=breakout|rH=na|rL=na|ud=na|ad=True|sar=None|dow=4",
+"wins": 3,
+"losses": 5,
+"sum_r": -1.927,
+"updated_ts": "2026-12-13T17:14:35.149707+00:00"
 },
 {
 "signature": "L|fib=breakout|ad=True|dow=5",
 "wins": 5,
 "losses": 3,
 "sum_r": 0.40800000000000014,
-"updated_ts": "2026-12-06T11:32:41.507130+00:00"
+"updated_ts": "2026-12-13T17:14:35.374981+00:00"
 },
 {
 "signature": "long|reg=BULL|fib=breakout|rH=na|rL=na|ud=na|ad=True|sar=None|dow=5",
 "wins": 5,
 "losses": 3,
 "sum_r": 0.40800000000000014,
-"updated_ts": "2026-12-06T11:32:41.507130+00:00"
+"updated_ts": "2026-12-13T17:14:35.374981+00:00"
 },
 {
 "signature": "S|fib=0.5-0.55|usdtd=na|sar=False",
 "wins": 74,
-"losses": 67,
-"sum_r": 6.677000000000001,
-"updated_ts": "2026-12-06T11:32:42.883369+00:00"
+"losses": 68,
+"sum_r": 5.677000000000001,
+"updated_ts": "2026-12-13T17:14:36.480445+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.5-0.55|rH=mid|rL=na|ud=na|ad=None|sar=False|dow=3",
 "wins": 3,
 "losses": 3,
 "sum_r": 1.5,
-"updated_ts": "2026-12-06T11:32:42.841555+00:00"
+"updated_ts": "2026-12-13T17:14:36.459376+00:00"
 },
 {
 "signature": "S|fib=deep|usdtd=na|sar=False",
 "wins": 27,
 "losses": 24,
 "sum_r": 8.784,
-"updated_ts": "2026-12-06T11:32:42.851835+00:00"
+"updated_ts": "2026-12-13T17:14:36.470282+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=deep|rH=mid|rL=na|ud=na|ad=None|sar=False|dow=2",
 "wins": 0,
 "losses": 1,
 "sum_r": -1.0,
-"updated_ts": "2026-12-06T11:32:40.199632+00:00"
+"updated_ts": "2026-12-13T17:14:34.044379+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.5-0.55|rH=lo|rL=na|ud=na|ad=None|sar=False|dow=3",
 "wins": 9,
 "losses": 0,
 "sum_r": 12.518,
-"updated_ts": "2026-12-06T11:32:42.843110+00:00"
+"updated_ts": "2026-12-13T17:14:36.460815+00:00"
 },
 {
 "signature": "S|fib=0.55-0.618|usdtd=na|sar=False",
 "wins": 118,
-"losses": 58,
-"sum_r": 74.039,
-"updated_ts": "2026-12-06T11:32:42.856232+00:00"
+"losses": 59,
+"sum_r": 73.039,
+"updated_ts": "2026-12-13T17:14:36.482201+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.55-0.618|rH=lo|rL=na|ud=na|ad=None|sar=False|dow=4",
 "wins": 24,
-"losses": 5,
-"sum_r": 21.175,
-"updated_ts": "2026-12-06T11:32:42.737791+00:00"
+"losses": 6,
+"sum_r": 20.175,
+"updated_ts": "2026-12-13T17:14:36.482201+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.55-0.618|rH=lo|rL=na|ud=na|ad=None|sar=False|dow=6",
 "wins": 8,
 "losses": 4,
 "sum_r": 3.1449999999999996,
-"updated_ts": "2026-12-06T11:32:42.808207+00:00"
+"updated_ts": "2026-12-13T17:14:36.422564+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.5-0.55|rH=mid|rL=na|ud=na|ad=None|sar=False|dow=0",
 "wins": 1,
 "losses": 4,
 "sum_r": -2.5,
-"updated_ts": "2026-12-06T11:32:41.813821+00:00"
+"updated_ts": "2026-12-13T17:14:35.700079+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=deep|rH=lo|rL=na|ud=na|ad=None|sar=False|dow=2",
 "wins": 0,
 "losses": 3,
 "sum_r": -3.0,
-"updated_ts": "2026-12-06T11:32:42.771850+00:00"
+"updated_ts": "2026-12-13T17:14:36.417647+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.5-0.55|rH=mid|rL=na|ud=na|ad=None|sar=False|dow=1",
 "wins": 3,
 "losses": 4,
 "sum_r": 0.5,
-"updated_ts": "2026-12-06T11:32:42.730107+00:00"
+"updated_ts": "2026-12-13T17:14:36.380449+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.5-0.55|rH=lo|rL=na|ud=na|ad=None|sar=False|dow=4",
 "wins": 14,
 "losses": 10,
 "sum_r": 4.129,
-"updated_ts": "2026-12-06T11:32:42.739721+00:00"
+"updated_ts": "2026-12-13T17:14:36.391156+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.5-0.55|rH=lo|rL=na|ud=na|ad=None|sar=False|dow=2",
 "wins": 8,
 "losses": 7,
 "sum_r": -1.884,
-"updated_ts": "2026-12-06T11:32:41.901669+00:00"
+"updated_ts": "2026-12-13T17:14:35.781691+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.55-0.618|rH=lo|rL=na|ud=na|ad=None|sar=False|dow=2",
 "wins": 14,
 "losses": 6,
 "sum_r": 12.081,
-"updated_ts": "2026-12-06T11:32:42.773160+00:00"
+"updated_ts": "2026-12-13T17:14:36.419068+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=deep|rH=lo|rL=na|ud=na|ad=None|sar=False|dow=6",
 "wins": 4,
 "losses": 0,
 "sum_r": 4.051,
-"updated_ts": "2026-12-06T11:32:40.232769+00:00"
+"updated_ts": "2026-12-13T17:14:34.081101+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.55-0.618|rH=lo|rL=na|ud=na|ad=None|sar=False|dow=0",
 "wins": 21,
 "losses": 6,
 "sum_r": 18.679000000000002,
-"updated_ts": "2026-12-06T11:32:42.822179+00:00"
+"updated_ts": "2026-12-13T17:14:36.430191+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.5-0.55|rH=lo|rL=na|ud=na|ad=None|sar=False|dow=0",
 "wins": 13,
 "losses": 10,
 "sum_r": 1.6600000000000001,
-"updated_ts": "2026-12-06T11:32:42.746249+00:00"
+"updated_ts": "2026-12-13T17:14:36.397269+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=deep|rH=lo|rL=na|ud=na|ad=None|sar=False|dow=0",
 "wins": 2,
 "losses": 7,
 "sum_r": -4.958,
-"updated_ts": "2026-12-06T11:32:42.814708+00:00"
+"updated_ts": "2026-12-13T17:14:36.428857+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=deep|rH=lo|rL=na|ud=na|ad=None|sar=False|dow=4",
 "wins": 14,
 "losses": 1,
 "sum_r": 18.069,
-"updated_ts": "2026-12-06T11:32:42.614540+00:00"
+"updated_ts": "2026-12-13T17:14:36.341493+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.55-0.618|rH=mid|rL=na|ud=na|ad=None|sar=False|dow=6",
 "wins": 3,
 "losses": 4,
 "sum_r": -1.38,
-"updated_ts": "2026-12-06T11:32:41.860030+00:00"
+"updated_ts": "2026-12-13T17:14:35.751857+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.5-0.55|rH=mid|rL=na|ud=na|ad=None|sar=False|dow=2",
 "wins": 3,
 "losses": 5,
 "sum_r": -1.458,
-"updated_ts": "2026-12-06T11:32:41.900481+00:00"
+"updated_ts": "2026-12-13T17:14:35.780274+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.5-0.55|rH=lo|rL=na|ud=na|ad=None|sar=False|dow=1",
 "wins": 11,
 "losses": 12,
 "sum_r": -3.375,
-"updated_ts": "2026-12-06T11:32:42.744929+00:00"
+"updated_ts": "2026-12-13T17:14:36.395806+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.55-0.618|rH=lo|rL=na|ud=na|ad=None|sar=False|dow=1",
 "wins": 13,
 "losses": 7,
 "sum_r": 5.622999999999999,
-"updated_ts": "2026-12-06T11:32:42.721000+00:00"
+"updated_ts": "2026-12-13T17:14:36.370203+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.55-0.618|rH=mid|rL=na|ud=na|ad=None|sar=False|dow=4",
 "wins": 0,
 "losses": 4,
 "sum_r": -4.0,
-"updated_ts": "2026-12-06T11:32:41.843277+00:00"
+"updated_ts": "2026-12-13T17:14:35.733242+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.5-0.55|rH=mid|rL=na|ud=na|ad=None|sar=False|dow=6",
 "wins": 0,
 "losses": 1,
 "sum_r": -1.0,
-"updated_ts": "2026-12-06T11:32:40.640375+00:00"
+"updated_ts": "2026-12-13T17:14:34.508587+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.5-0.55|rH=lo|rL=na|ud=na|ad=None|sar=False|dow=6",
 "wins": 5,
 "losses": 4,
 "sum_r": 1.5359999999999996,
-"updated_ts": "2026-12-06T11:32:42.812948+00:00"
+"updated_ts": "2026-12-13T17:14:36.427573+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.55-0.618|rH=lo|rL=na|ud=na|ad=None|sar=False|dow=3",
 "wins": 9,
 "losses": 4,
 "sum_r": 8.513,
-"updated_ts": "2026-12-06T11:32:42.832847+00:00"
+"updated_ts": "2026-12-13T17:14:36.440864+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.55-0.618|rH=mid|rL=na|ud=na|ad=None|sar=False|dow=0",
 "wins": 9,
 "losses": 4,
 "sum_r": 4.5969999999999995,
-"updated_ts": "2026-12-06T11:32:42.824276+00:00"
+"updated_ts": "2026-12-13T17:14:36.432178+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.55-0.618|rH=mid|rL=na|ud=na|ad=None|sar=False|dow=1",
 "wins": 5,
 "losses": 3,
 "sum_r": 2.545,
-"updated_ts": "2026-12-06T11:32:42.728231+00:00"
+"updated_ts": "2026-12-13T17:14:36.378279+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.55-0.618|rH=lo|rL=na|ud=na|ad=None|sar=False|dow=5",
 "wins": 2,
 "losses": 6,
 "sum_r": -3.988,
-"updated_ts": "2026-12-06T11:32:42.856232+00:00"
+"updated_ts": "2026-12-13T17:14:36.475151+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=deep|rH=mid|rL=na|ud=na|ad=None|sar=False|dow=3",
 "wins": 1,
 "losses": 0,
 "sum_r": 1.5,
-"updated_ts": "2026-12-06T11:32:41.601402+00:00"
+"updated_ts": "2026-12-13T17:14:35.474209+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.55-0.618|rH=mid|rL=na|ud=na|ad=None|sar=False|dow=2",
 "wins": 3,
 "losses": 2,
 "sum_r": 1.524,
-"updated_ts": "2026-12-06T11:32:42.826399+00:00"
+"updated_ts": "2026-12-13T17:14:36.434440+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=deep|rH=lo|rL=na|ud=na|ad=None|sar=False|dow=5",
 "wins": 2,
 "losses": 4,
 "sum_r": -2.965,
-"updated_ts": "2026-12-06T11:32:42.851835+00:00"
+"updated_ts": "2026-12-13T17:14:36.470282+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=deep|rH=mid|rL=na|ud=na|ad=None|sar=False|dow=0",
 "wins": 1,
 "losses": 1,
 "sum_r": 0.5,
-"updated_ts": "2026-12-06T11:32:42.623467+00:00"
+"updated_ts": "2026-12-13T17:14:36.351793+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=deep|rH=lo|rL=na|ud=na|ad=None|sar=False|dow=1",
 "wins": 1,
 "losses": 6,
 "sum_r": -4.5,
-"updated_ts": "2026-12-06T11:32:41.659808+00:00"
+"updated_ts": "2026-12-13T17:14:35.539288+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=deep|rH=mid|rL=na|ud=na|ad=None|sar=False|dow=1",
 "wins": 2,
 "losses": 0,
 "sum_r": 2.0869999999999997,
-"updated_ts": "2026-12-06T11:32:41.681603+00:00"
+"updated_ts": "2026-12-13T17:14:35.565841+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.55-0.618|rH=hi|rL=na|ud=na|ad=None|sar=False|dow=4",
 "wins": 1,
 "losses": 0,
 "sum_r": 1.5,
-"updated_ts": "2026-12-06T11:32:41.685951+00:00"
+"updated_ts": "2026-12-13T17:14:35.571254+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=deep|rH=mid|rL=na|ud=na|ad=None|sar=False|dow=5",
 "wins": 0,
 "losses": 1,
 "sum_r": -1.0,
-"updated_ts": "2026-12-06T11:32:41.784566+00:00"
+"updated_ts": "2026-12-13T17:14:35.675757+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.55-0.618|rH=mid|rL=na|ud=na|ad=None|sar=False|dow=5",
 "wins": 3,
 "losses": 1,
 "sum_r": 1.525,
-"updated_ts": "2026-12-06T11:32:41.845165+00:00"
+"updated_ts": "2026-12-13T17:14:35.735227+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.55-0.618|rH=mid|rL=na|ud=na|ad=None|sar=False|dow=3",
 "wins": 3,
 "losses": 2,
 "sum_r": 2.5,
-"updated_ts": "2026-12-06T11:32:42.844355+00:00"
+"updated_ts": "2026-12-13T17:14:36.462171+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.5-0.55|rH=mid|rL=na|ud=na|ad=None|sar=False|dow=4",
 "wins": 1,
 "losses": 0,
 "sum_r": 0.515,
-"updated_ts": "2026-12-06T11:32:42.629506+00:00"
+"updated_ts": "2026-12-13T17:14:36.359689+00:00"
 },
 {
 "signature": "short|reg=BEAR|fib=0.5-0.55|rH=lo|rL=na|ud=na|ad=None|sar=False|dow=5",
 "wins": 3,
-"losses": 7,
-"sum_r": -5.464,
-"updated_ts": "2026-12-06T11:32:42.883369+00:00"
+"losses": 8,
+"sum_r": -6.464,
+"updated_ts": "2026-12-13T17:14:36.480445+00:00"
 }
 ],
 "lessons": [
 {
 "id": 19,
-"ts": "2026-12-06T11:32:42.522210+00:00",
-"signature": "L|fib=golden|ad=None|dow=0",
+"ts": "2026-12-13T17:14:33.935256+00:00",
+"signature": "L|fib=breakout|ad=True|dow=0",
 "kind": "FAVOR",
-"text": "✅ Diutamakan: sinyal LONG pola [fib golden, A/D datar, Sen] menang 160/242 (66%). Diberi prioritas.",
-"win_rate": 0.661,
-"samples": 242
+"text": "✅ Diutamakan: sinyal LONG pola [fib breakout, A/D naik, Sen] menang 17/26 (65%). Diberi prioritas.",
+"win_rate": 0.654,
+"samples": 26
 },
 {
 "id": 20,
-"ts": "2026-12-06T11:32:39.165122+00:00",
-"signature": "L|fib=golden|ad=None|dow=1",
-"kind": "FAVOR",
-"text": "✅ Diutamakan: sinyal LONG pola [fib golden, A/D datar, Sel] menang 27/41 (66%). Diberi prioritas.",
-"win_rate": 0.659,
-"samples": 41
-},
-{
-"id": 21,
-"ts": "2026-12-06T11:32:38.871545+00:00",
-"signature": "L|fib=golden|ad=None|dow=3",
-"kind": "FAVOR",
-"text": "✅ Diutamakan: sinyal LONG pola [fib golden, A/D datar, Kam] menang 24/36 (67%). Diberi prioritas.",
-"win_rate": 0.667,
+"ts": "2026-12-13T17:14:33.443999+00:00",
+"signature": "L|fib=golden|ad=None|dow=0",
+"kind": "BLOCK",
+"text": "❌ Diblokir: sinyal LONG pola [fib golden, A/D datar, Sen] hanya menang 12/36 (33%). Pola ini dihindari.",
+"win_rate": 0.333,
 "samples": 36
 },
 {
+"id": 21,
+"ts": "2026-12-13T17:14:34.689120+00:00",
+"signature": "L|fib=golden|ad=None|dow=1",
+"kind": "BLOCK",
+"text": "❌ Diblokir: sinyal LONG pola [fib golden, A/D datar, Sel] hanya menang 44/127 (35%). Pola ini dihindari.",
+"win_rate": 0.346,
+"samples": 127
+},
+{
 "id": 22,
-"ts": "2026-12-06T11:32:38.976359+00:00",
-"signature": "L|fib=golden|ad=None|dow=4",
+"ts": "2026-12-13T17:14:32.913350+00:00",
+"signature": "L|fib=golden|ad=None|dow=3",
 "kind": "FAVOR",
-"text": "✅ Diutamakan: sinyal LONG pola [fib golden, A/D datar, Jum] menang 18/27 (67%). Diberi prioritas.",
+"text": "✅ Diutamakan: sinyal LONG pola [fib golden, A/D datar, Kam] menang 4/6 (67%). Diberi prioritas.",
 "win_rate": 0.667,
-"samples": 27
+"samples": 6
 },
 {
 "id": 23,
-"ts": "2026-12-06T11:32:42.413542+00:00",
-"signature": "L|fib=golden|ad=None|dow=5",
-"kind": "FAVOR",
-"text": "✅ Diutamakan: sinyal LONG pola [fib golden, A/D datar, Sab] menang 167/232 (72%). Diberi prioritas.",
-"win_rate": 0.72,
-"samples": 232
+"ts": "2026-12-13T17:14:33.741970+00:00",
+"signature": "L|fib=breakout|ad=True|dow=3",
+"kind": "BLOCK",
+"text": "❌ Diblokir: sinyal LONG pola [fib breakout, A/D naik, Kam] hanya menang 10/30 (33%). Pola ini dihindari.",
+"win_rate": 0.333,
+"samples": 30
 },
 {
 "id": 24,
-"ts": "2026-12-06T11:32:40.194679+00:00",
-"signature": "L|fib=breakout|ad=True|dow=4",
-"kind": "FAVOR",
-"text": "✅ Diutamakan: sinyal LONG pola [fib breakout, A/D naik, Jum] menang 7/10 (70%). Diberi prioritas.",
-"win_rate": 0.7,
-"samples": 10
+"ts": "2026-12-13T17:14:33.025853+00:00",
+"signature": "L|fib=golden|ad=None|dow=3",
+"kind": "BLOCK",
+"text": "❌ Diblokir: sinyal LONG pola [fib golden, A/D datar, Kam] hanya menang 14/41 (34%). Pola ini dihindari.",
+"win_rate": 0.341,
+"samples": 41
 },
 {
 "id": 25,
-"ts": "2026-12-06T11:32:41.500989+00:00",
-"signature": "L|fib=breakout|ad=True|dow=3",
+"ts": "2026-12-13T17:14:36.335576+00:00",
+"signature": "L|fib=golden|ad=None|dow=4",
 "kind": "BLOCK",
-"text": "❌ Diblokir: sinyal LONG pola [fib breakout, A/D naik, Kam] hanya menang 13/38 (34%). Pola ini dihindari.",
-"win_rate": 0.342,
-"samples": 38
+"text": "❌ Diblokir: sinyal LONG pola [fib golden, A/D datar, Jum] hanya menang 60/207 (29%). Pola ini dihindari.",
+"win_rate": 0.29,
+"samples": 207
 },
 {
 "id": 26,
-"ts": "2026-12-06T11:32:42.016221+00:00",
-"signature": "L|fib=golden|ad=None|dow=6",
-"kind": "FAVOR",
-"text": "✅ Diutamakan: sinyal LONG pola [fib golden, A/D datar, Min] menang 130/200 (65%). Diberi prioritas.",
-"win_rate": 0.65,
-"samples": 200
+"ts": "2026-12-13T17:14:33.113860+00:00",
+"signature": "L|fib=golden|ad=None|dow=5",
+"kind": "BLOCK",
+"text": "❌ Diblokir: sinyal LONG pola [fib golden, A/D datar, Sab] hanya menang 4/12 (33%). Pola ini dihindari.",
+"win_rate": 0.333,
+"samples": 12
 },
 {
 "id": 27,
-"ts": "2026-12-06T11:32:42.395222+00:00",
-"signature": "L|fib=breakout|ad=True|dow=6",
+"ts": "2026-12-13T17:14:35.916555+00:00",
+"signature": "L|fib=golden|ad=None|dow=6",
 "kind": "FAVOR",
-"text": "✅ Diutamakan: sinyal LONG pola [fib breakout, A/D naik, Min] menang 16/21 (76%). Diberi prioritas.",
-"win_rate": 0.762,
-"samples": 21
+"text": "✅ Diutamakan: sinyal LONG pola [fib golden, A/D datar, Min] menang 131/201 (65%). Diberi prioritas.",
+"win_rate": 0.652,
+"samples": 201
 },
 {
 "id": 28,
-"ts": "2026-12-06T11:32:42.502487+00:00",
+"ts": "2026-12-13T17:14:36.305341+00:00",
 "signature": "L|fib=breakout|ad=True|dow=1",
 "kind": "BLOCK",
-"text": "❌ Diblokir: sinyal LONG pola [fib breakout, A/D naik, Sel] hanya menang 3/13 (23%). Pola ini dihindari.",
-"win_rate": 0.231,
-"samples": 13
+"text": "❌ Diblokir: sinyal LONG pola [fib breakout, A/D naik, Sel] hanya menang 2/12 (17%). Pola ini dihindari.",
+"win_rate": 0.167,
+"samples": 12
 },
 {
 "id": 29,
-"ts": "2026-12-06T11:32:40.584318+00:00",
+"ts": "2026-12-13T17:14:34.399816+00:00",
 "signature": "L|fib=golden|ad=None|dow=2",
 "kind": "FAVOR",
-"text": "✅ Diutamakan: sinyal LONG pola [fib golden, A/D datar, Rab] menang 82/126 (65%). Diberi prioritas.",
-"win_rate": 0.651,
-"samples": 126
+"text": "✅ Diutamakan: sinyal LONG pola [fib golden, A/D datar, Rab] menang 74/113 (65%). Diberi prioritas.",
+"win_rate": 0.655,
+"samples": 113
 },
 {
 "id": 30,
-"ts": "2026-12-06T11:32:40.086509+00:00",
-"signature": "L|fib=breakout|ad=True|dow=0",
+"ts": "2026-12-13T17:14:36.232267+00:00",
+"signature": "L|fib=golden|ad=None|dow=5",
 "kind": "FAVOR",
-"text": "✅ Diutamakan: sinyal LONG pola [fib breakout, A/D naik, Sen] menang 9/13 (69%). Diberi prioritas.",
-"win_rate": 0.692,
-"samples": 13
+"text": "✅ Diutamakan: sinyal LONG pola [fib golden, A/D datar, Sab] menang 158/220 (72%). Diberi prioritas.",
+"win_rate": 0.718,
+"samples": 220
 },
 {
 "id": 31,
-"ts": "2026-12-06T11:32:40.240145+00:00",
+"ts": "2026-12-13T17:14:36.210788+00:00",
+"signature": "L|fib=breakout|ad=True|dow=6",
+"kind": "FAVOR",
+"text": "✅ Diutamakan: sinyal LONG pola [fib breakout, A/D naik, Min] menang 14/18 (78%). Diberi prioritas.",
+"win_rate": 0.778,
+"samples": 18
+},
+{
+"id": 32,
+"ts": "2026-12-13T17:14:34.092160+00:00",
 "signature": "S|fib=0.5-0.55|usdtd=na|sar=False",
 "kind": "BLOCK",
 "text": "❌ Diblokir: sinyal SHORT pola [fib 0.5-0.55, USDT.D na, SAR no] hanya menang 4/12 (33%). Pola ini dihindari.",
@@ -611,17 +620,17 @@
 "samples": 12
 },
 {
-"id": 32,
-"ts": "2026-12-06T11:32:42.856232+00:00",
+"id": 33,
+"ts": "2026-12-13T17:14:36.482201+00:00",
 "signature": "S|fib=0.55-0.618|usdtd=na|sar=False",
 "kind": "FAVOR",
-"text": "✅ Diutamakan: sinyal SHORT pola [fib 0.55-0.618, USDT.D na, SAR no] menang 118/176 (67%). Diberi prioritas.",
-"win_rate": 0.67,
-"samples": 176
+"text": "✅ Diutamakan: sinyal SHORT pola [fib 0.55-0.618, USDT.D na, SAR no] menang 118/177 (67%). Diberi prioritas.",
+"win_rate": 0.667,
+"samples": 177
 },
 {
-"id": 33,
-"ts": "2026-12-06T11:32:40.232769+00:00",
+"id": 34,
+"ts": "2026-12-13T17:14:34.081101+00:00",
 "signature": "S|fib=deep|usdtd=na|sar=False",
 "kind": "FAVOR",
 "text": "✅ Diutamakan: sinyal SHORT pola [fib deep, USDT.D na, SAR no] menang 4/6 (67%). Diberi prioritas.",
@@ -629,8 +638,8 @@
 "samples": 6
 },
 {
-"id": 34,
-"ts": "2026-12-06T11:32:41.474270+00:00",
+"id": 35,
+"ts": "2026-12-13T17:14:35.354192+00:00",
 "signature": "L|fib=breakout|ad=True|dow=5",
 "kind": "FAVOR",
 "text": "✅ Diutamakan: sinyal LONG pola [fib breakout, A/D naik, Sab] menang 5/7 (71%). Diberi prioritas.",
@@ -638,22 +647,13 @@
 "samples": 7
 },
 {
-"id": 35,
-"ts": "2026-12-06T11:32:40.885088+00:00",
+"id": 36,
+"ts": "2026-12-13T17:14:34.745166+00:00",
 "signature": "L|fib=breakout|ad=True|dow=2",
 "kind": "BLOCK",
 "text": "❌ Diblokir: sinyal LONG pola [fib breakout, A/D naik, Rab] hanya menang 2/6 (33%). Pola ini dihindari.",
 "win_rate": 0.333,
 "samples": 6
-},
-{
-"id": 36,
-"ts": "2026-12-06T11:32:42.604646+00:00",
-"signature": "L|fib=golden|ad=None|dow=4",
-"kind": "BLOCK",
-"text": "❌ Diblokir: sinyal LONG pola [fib golden, A/D datar, Jum] hanya menang 75/228 (33%). Pola ini dihindari.",
-"win_rate": 0.329,
-"samples": 228
 }
 ]
 }
